@@ -23,8 +23,8 @@ Python · FastAPI · PyTorch · PostgreSQL · React · ROS2 · Docker
 **Truvanta AI** — fact-checking pipeline that combines text classification with external evidence retrieval to evaluate news claims and return a confidence-scored result.
 [→ Live](https://truvantaai.tech) &nbsp;·&nbsp;[→ Repository](https://github.com/BharatChandra-sys/TruvantaAI) 
 
-**MedVision AI** — explainable ulcer-risk detection combining a CNN with Grad-CAM and SHAP, so the prediction comes with a reason a clinician can actually check.
-[→ Live](https://diabetic-ulcer-ai-system.vercel.app) &nbsp;·&nbsp; [→ Repository](https://github.com/BharatChandra-sys/diabetic-ulcer-ai-system)
+**UlcerTrace** — explainable ulcer-risk detection combining a CNN with Grad-CAM and SHAP, so the prediction comes with a reason a clinician can actually check.
+[→ Live](https://ulcertrace.vercel.app) &nbsp;·&nbsp; [→ Repository](https://github.com/BharatChandra-sys/diabetic-ulcer-ai-system)
 
 ---
 
@@ -38,6 +38,9 @@ Python · FastAPI · PyTorch · PostgreSQL · React · ROS2 · Docker
 
 **GARI** — GITAM Aerospace Rocketry Initiative. I lead CS.
 [→ gari.live](https://gari.live)
+
+**MAA Digital** — MAA Digital Print & Sign.
+[→ website](https://maadigitalprintsigns.com)
 
 ---
 
